@@ -1,0 +1,24 @@
+@font-face{
+    font-family: "Epilogue";
+    src:
+        url(fonts/epilogue.woff2) format("woff2");
+}
+
+#à_propos{
+    color: #131313;
+    font-size: 1rem;
+    font-family: "Epilogue", sans-serif;
+}
+
+
+
+#titre_sous_section_CV{
+    color: #131313;
+    font-size: 1.25rem;
+}
+
+#titre_section_CV{
+    color: #460ae6;
+    font-size: 1.8rem;
+    font-family: "Epilogue", sans-serif;
+}

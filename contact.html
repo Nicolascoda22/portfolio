@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nicolas Gobelin – Contact</title>
+</head>
+
+<body id="haut">
+
+  <!-- ========== EN-TÊTE : identique sur toutes les pages ========== -->
+  <header>
+    <p><a href="index.html">Nicolas Gobelin</a></p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#projets">Projets</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== INTRODUCTION ========== -->
+    <section id="intro">
+      <h1>Contact</h1>
+      <p>
+        Une proposition d'alternance, une question sur un projet ?
+        Écrivez-moi, je réponds sous 48 heures.
+      </p>
+    </section>
+
+    <!-- ========== COORDONNÉES ========== -->
+    <section id="coordonnees">
+      <h2>Coordonnées</h2>
+      <!-- <address> : informations de contact de l'auteur de la page -->
+      <address>
+        <p>
+          Avignon (84)
+        </p>
+        <p>
+          <!-- mailto: ouvre le logiciel de messagerie -->
+          <a href="mailto:nicolas.gobelin@coda-student.school">nicolas.gobelin@coda-student.school</a>
+        </p>
+        <p>
+          <!-- tel: lance un appel sur mobile -->
+          <a href="tel:+33695760238">06 95 76 02 38</a>
+        </p>
+        <p>
+          <a href="https://www.linkedin.com/in/nicolas-gobelin-3607041b7/" target="_blank">Mon profil LinkedIn</a>
+        </p>
+      </address>
+    </section>
+
+    <!-- ========== FORMULAIRE ========== -->
+    <section id="formulaire">
+      <h2>Formulaire de contact</h2>
+
+      <!--
+        Le HTML ne fait que la partie visible du formulaire (front-end).
+        Pour recevoir les données, il faut un programme côté serveur (back-end) :
+        ici, le script post.php se contente d'afficher ce qu'il a reçu.
+      -->
+      <form action="https://www.codeausoleil.fr/coda/projet-cv/post.php" method="post">
+
+        <!-- <fieldset> regroupe des champs liés ; <legend> donne le nom du groupe -->
+        <fieldset>
+          <legend>Vos coordonnées</legend>
+
+          <p>
+            <!-- Le "for" du label correspond à l'"id" du champ -->
+            <label for="nom">Nom et prénom</label>
+            <input type="text" id="nom" name="nom" required>
+          </p>
+
+          <p>
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email"
+                   placeholder="prenom.nom@exemple.fr" required>
+          </p>
+
+          <p>
+            <label for="entreprise">Entreprise (facultatif)</label>
+            <input type="text" id="entreprise" name="entreprise">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Votre message</legend>
+
+          <p>
+            <label for="motif">Motif</label>
+            <select id="motif" name="motif" required>
+              <option value="">-- Choisissez un motif --</option>
+              <option value="stage">Proposition de stage</option>
+              <option value="alternance">Proposition d'alternance</option>
+              <option value="projet">Question sur un projet</option>
+              <option value="autre">Autre</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <input type="checkbox" id="consentement" name="consentement" required>
+          <label for="consentement">
+            J'accepte que mes informations soient utilisées pour me recontacter.
+          </label>
+        </p>
+
+        <p>
+          <button type="submit">Envoyer</button>
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ========== PIED DE PAGE : identique sur toutes les pages ========== -->
+  <footer>
+    <p>
+      En formation à
+      <a href="https://www.coda.school/" target="_blank">
+        <img src="images/logo-coda.png" alt="CODA, École supérieure d'Informatique">
+      </a>
+    </p>
+    <ul>
+      <li><a href="https://github.com/Nicolascoda22" target="_blank">Mon profil GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/nicolas-gobelin-3607041b7/" target="_blank">Mon profil LinkedIn</a></li>
+      <li><a href="Nicolas_Gobelin_CV_nouvelle_version.pdf" target="_blank">Télécharger mon CV</a></li>
+    </ul>
+    <p>&copy; 2026 Nicolas Gobelin</p>
+    <a href="#haut">Retour en haut</a>
+  </footer>
+
+</body>
+</html>

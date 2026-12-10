@@ -2,24 +2,30 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Accueil</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- ========== EN-TÊTE : identique sur toutes les pages ========== -->
+
     <header>
 
         <p id="top"><a href="">Nicolas Gobelin</a></p>
+        <nav>
         <ul>
             <li><a href="index.html">Accueil Profil Nicolas Gobelin</a></li>
             <li><a href="cv.html" target="_blank">CV</a></li>
-            <li><a href="">Projets</a></li>
-            <li><a href="">Contact</a></li>
+            <li><a href="index.html#projets">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
         </ul>
-
+        </nav>
     </header>
 
     <main>
+
+    <!-- ========== 1. PRÉSENTATION ========== -->
 
         <section>
             <h1>Nicolas Gobelin</h1>
@@ -31,80 +37,88 @@
 
         </section>
 
-        <section>
-            <h2 id="à_propos">À propos</h2>
+    <!-- ========== 2. À PROPOS ========== -->
+
+        <section id="à_propos">
+            <h2>À propos</h2>
 
             <article>
 
                 <p>Après un master en sciences de la mer, où je lançais des simulations sur un cluster de 
                    calcul Linux et traitais des données en Python, je me suis reconverti dans l'informatique. 
                    En 1re année à CODA Avignon, je cherche une alternance en support et systèmes à partir de 
-                   septembre 2027 (3 semaines en entreprise, 1 semaine à l'école).</p>
+                   <time datetime="2027-09">septembre 2027</time> (3 semaines en entreprise, 1 semaine à l'école).</p>
 
             </article>
         </section>
 
-        <section>
-            <h2 >En bref</h2>
+    <!-- ========== 3. INFOS PRATIQUES ========== -->
 
-            <article>
-                <dl>
+        <section id="en-bref">
+            <h2 >En bref</h2>
+            <dl>
+                <div>
                     <dt>Titre visé</dt>
                     <dd><a href="https://www.coda.school/metier/technicien-sup-systemes-reseaux-tssr" target="_blank">Technicien support systèmes et réseaux</a></dd>
-                </dl>
-            </article>
-
-            <article>
-                <dl>
+                </div>
+                <div>
                     <dt>Alternance</dt>
-                    <dd>Contrat d'apprentissage à partir de Septembre 2027</dd>
-                </dl>
-            </article>
-
-            <article>
-                <dl>
+                    <dd>Contrat d'apprentissage à partir de <time datetime="2027-09">Septembre 2027</time></dd>
+                </div>
+                <div>
                     <dt>Rythme</dt>
                     <dd>3 semaines en entrerpise, 1 semaine en formation</dd>
-                </dl>
-            </article>
-
-            <article>
-                <dl>
+                </div>
+                <div>
                     <dt>Mobilité</dt>
                     <dd>Permis B</dd>
-                </dl>
-            </article>
-
+                </div>
+            </dl>
         </section>   
-        
-        <section>
+   
+    <!-- ========== 4. PROJETS ========== -->        
+
+        <section id="projets">
             <h2>Projets</h2>
 
             <article>
                 <h3>Simulation du Kuroshio sur 10 ans avec le modèle CROCO</h3>
-                <dl>
-                    <dt>Avril 2023 | OSU Pythéas, projet master</dt>
-                    <dd>J'ai configuré le modèle CROCO et lancé une simulation de 10 ans sur le cluster 
-                        de calcul de l'OSU, en ligne de commande Linux. Résultat : une simulation validée 
-                        en la comparant à la littérature.</dd>
-                </dl>
-                <img src="Kuroshio.png" alt="Simulation Kuroshio">
+                <figure>
+                    <img src="Kuroshio.png" alt="Titre : Simulation Kuroshio en Juin">
+                    <figcaption>Titre : Simulation du Kuroshio en Juin</figcaption>
+                </figure>
+                <p><time datetime="2023-04">Avril 2023</time> | OSU Pythéas, projet master</p>
+                <p>J'ai configuré le modèle CROCO et lancé une simulation de 10 ans sur le cluster 
+                    de calcul de l'OSU, en ligne de commande Linux. Résultat : une simulation validée 
+                    en la comparant à la littérature.
+                </p>
                 
+                <ul>
+                    <li>Terminal Linux</li>
+                    <li>CROCO</li>
+                </ul>
             </article>
 
             <article>
                 <h3>Création de graphiques et de cartes de données océanographique sur python</h3>
-                <dl>
-                    <dt>Octobre 2021 | Aix-Marseille-Université, projet licence</dt>
-                    <dd>J’ai construit un algorithme Python qui lisait des données avec la librairie 
-                        pandas et créait les figures en tenant compte du jour, la région et du niveau 
-                        de l’eau.</dd>
-                </dl>
-                <img src="presentation.png" alt="Cartes de température de surface en Méditerranée">
+                <figure>
+                    <img src="presentation.png" alt="Titre : Cartes de température de surface en Méditerranée">
+                    <figcaption>Titre : Cartes de température de surface en Méditerranée</figcaption>
+                </figure>
+                <p><time datetime="2021-10">Octobre 2021</time> | Aix-Marseille-Université, projet licence</p>
+                <p>J’ai construit un algorithme Python qui lisait des données avec la librairie 
+                    pandas et créait les figures en tenant compte du jour, la région et du niveau 
+                    de l’eau.</p>
+                
+                <ul>
+                    <li>Python</li>
+                </ul>
                 
         </section> 
 
     </main>
+
+      <!-- ========== PIED DE PAGE : identique sur toutes les pages ========== -->
 
     <footer>
 
